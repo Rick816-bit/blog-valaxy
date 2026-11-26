@@ -2,7 +2,7 @@
 title: RiB 的 Valaxy 功能体验
 date: 2026-11-25
 description: 一篇用于体验 Valaxy Sakura 主题、Markdown 扩展和 Vue 组件能力的示例文章。
-cover: /images/wallpapers/wallhaven-zyxq6j.jpg
+cover: [/images/wallpapers/sky/wallhaven-7jm33o.jpg, /images/wallpapers/city/wallhaven-21j36y.jpg, /images/wallpapers/city/wallhaven-qr5mdl.jpg, /images/wallpapers/girls/wallhaven-6le9xw.jpg, /images/wallpapers/girls/wallhaven-rqw2m1.jpg, /images/wallpapers/scenery/wallhaven-21j11g.jpg, /images/wallpapers/girls/wallhaven-858k3j.jpg, /images/wallpapers/girls/wallhaven-yxoejx.jpg]
 categories: [Valaxy]
 tags: [Valaxy, Sakura]
 

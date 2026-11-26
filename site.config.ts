@@ -40,6 +40,11 @@ export default defineSiteConfig({
     provider: 'local',
   },
 
+  // 文章封面是随机数组，分享图用固定的一张兜底
+  seo: {
+    ogImage: '/images/wallpapers/girls/wallhaven-3l2vm3.jpg',
+  },
+
   comment: {
     enable: true,
   },

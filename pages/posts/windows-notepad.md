@@ -1,7 +1,7 @@
 ---
 title: 被 Windows 记事本坑了
 date: 2026-11-25
-cover: /images/wallpapers/wallhaven-3z9dz9.jpg
+cover: [/images/wallpapers/girls/wallhaven-rrdgp1.jpg, /images/wallpapers/girls/wallhaven-yxoejx.jpg, /images/wallpapers/girls/wallhaven-858k3j.jpg, /images/wallpapers/sky/wallhaven-7jm33o.jpg, /images/wallpapers/girls/wallhaven-gwvqqq.jpg, /images/wallpapers/girls/wallhaven-21jgpg.jpg, /images/wallpapers/scenery/wallhaven-8gpe31.jpg, /images/wallpapers/scenery/wallhaven-21j11g.jpg]
 tags: [awful]
 categories: [随笔]
 ---

@@ -129,6 +129,13 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
+    '/wallpapers/': RouteRecordInfo<
+      '/wallpapers/',
+      '/wallpapers',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
   }
 
   /**
@@ -249,6 +256,14 @@ declare module 'vue-router/auto-routes' {
     'pages/tags/index.md': {
       routes:
         | '/tags/'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'pages/wallpapers/index.md': {
+      routes:
+        | '/wallpapers/'
       views:
         | never
       pathParamNames:
