@@ -32,7 +32,7 @@ export default defineValaxyConfig<ThemeUserConfig>({
   // mcp: true,
 
   vite: {
-    base: '/blog-valaxy/',
+    base: '/',
   },
 
   themeConfig: {
