@@ -1,1 +1,10 @@
 // you can custom css here
+
+// 表格表头在暗色模式下文字几乎不可见：
+// UnoCSS prose 的 --un-prose-headings 是固定的深色值，不随主题明暗切换，
+// 而主题没有覆盖 .prose thead th 的颜色，导致 th 用了深色文字。
+.prose thead th,
+.markdown-body thead th {
+  color: var(--sakura-color-text-deep);
+  background-color: var(--sakura-color-muted-background);
+}

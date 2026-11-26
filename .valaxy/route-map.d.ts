@@ -94,9 +94,9 @@ declare module 'vue-router/auto-routes' {
       { page: ParamValue<false> },
       | never
     >,
-    '/posts/cname-and-tools': RouteRecordInfo<
-      '/posts/cname-and-tools',
-      '/posts/cname-and-tools',
+    '/posts/2026-11-26': RouteRecordInfo<
+      '/posts/2026-11-26',
+      '/posts/2026-11-26',
       Record<never, never>,
       Record<never, never>,
       | never
@@ -104,13 +104,6 @@ declare module 'vue-router/auto-routes' {
     '/posts/hello-rib': RouteRecordInfo<
       '/posts/hello-rib',
       '/posts/hello-rib',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/posts/my-new-post': RouteRecordInfo<
-      '/posts/my-new-post',
-      '/posts/my-new-post',
       Record<never, never>,
       Record<never, never>,
       | never
@@ -221,9 +214,9 @@ declare module 'vue-router/auto-routes' {
       pathParamNames:
         | 'page'
     }
-    'pages/posts/cname-and-tools.md': {
+    'pages/posts/2026-11-26.md': {
       routes:
-        | '/posts/cname-and-tools'
+        | '/posts/2026-11-26'
       views:
         | never
       pathParamNames:
@@ -232,14 +225,6 @@ declare module 'vue-router/auto-routes' {
     'pages/posts/hello-rib.md': {
       routes:
         | '/posts/hello-rib'
-      views:
-        | never
-      pathParamNames:
-        | never
-    }
-    'pages/posts/my-new-post.md': {
-      routes:
-        | '/posts/my-new-post'
       views:
         | never
       pathParamNames:

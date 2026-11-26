@@ -4,8 +4,8 @@ date: 2026-11-25
 description: 一篇用于体验 Valaxy Sakura 主题、Markdown 扩展和 Vue 组件能力的示例文章。
 cover: /images/wallpapers/wallhaven-zyxq6j.jpg
 categories: [Valaxy]
-tags: [Valaxy, Sakura, RiB]
-top: 2
+tags: [Valaxy, Sakura]
+
 ---
 
 <script setup lang="ts">

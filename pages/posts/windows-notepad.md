@@ -2,11 +2,10 @@
 title: 被 Windows 记事本坑了
 date: 2026-11-25
 cover: /images/wallpapers/wallhaven-3z9dz9.jpg
-tags: [随笔, RiB]
+tags: [awful]
 categories: [随笔]
 ---
 
-页内细嗦。
 
 <!-- more -->
 
