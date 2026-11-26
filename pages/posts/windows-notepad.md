@@ -1,7 +1,7 @@
 ---
 title: 被 Windows 记事本坑了
 date: 2026-11-25
-cover: https://valaxy-theme-sakura.s3.bitiful.net/wallpaper-2025%2Fwallhaven-3z9dz9.jpg
+cover: /images/wallpapers/wallhaven-3z9dz9.jpg
 tags: [随笔, RiB]
 categories: [随笔]
 ---

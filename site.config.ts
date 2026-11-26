@@ -1,16 +1,16 @@
 import { defineSiteConfig } from 'valaxy'
 
 export default defineSiteConfig({
-  url: 'https://rick816-bit.github.io/blog-valaxy/',
+  url: 'https://blog.rickw.xyz/',
   lang: 'zh-CN',
   languages: ['zh-CN'],
   timezone: 'Asia/Shanghai',
   title: 'RiB',
   subtitle: 'Have some RiBs!',
-  favicon: '/blog-valaxy/favicon.svg',
+  favicon: '/favicon.svg',
   author: {
     name: 'Rick',
-    avatar: '/blog-valaxy/favicon.svg',
+    avatar: '/favicon.svg',
     email: '',
     link: 'https://github.com/Rick816-bit',
     status: {
@@ -23,7 +23,7 @@ export default defineSiteConfig({
   social: [
     {
       name: 'RSS',
-      link: '/blog-valaxy/atom.xml',
+      link: '/atom.xml',
       icon: 'i-ri-rss-line',
       color: 'orange',
     },

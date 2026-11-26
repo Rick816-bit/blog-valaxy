@@ -1,7 +1,7 @@
 ---
 title: Hello, RiB!
 date: 2026-11-24
-cover: https://valaxy-theme-sakura.s3.bitiful.net/wallpaper-2025%2Fwallhaven-3l2vm3.jpg
+cover: /images/wallpapers/wallhaven-3l2vm3.jpg
 tags: [随笔, RiB]
 categories: [随笔]
 top: 1

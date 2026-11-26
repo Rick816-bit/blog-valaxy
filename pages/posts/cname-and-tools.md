@@ -1,7 +1,7 @@
 ---
 title: CNAME 与 Windows 开发工具
 date: 2026-11-25
-cover: https://valaxy-theme-sakura.s3.bitiful.net/wallpaper-2025%2Fwallhaven-rrdgp1.jpg
+cover: /images/wallpapers/wallhaven-rrdgp1.jpg
 tags: [开发, RiB]
 categories: [开发]
 ---
