@@ -13,8 +13,6 @@ export const wallpaperCategories = ["scenery","sky","city","daily","girls"] as c
 export const wallpaperPaths: Record<string, string[]> = {
   "scenery": [
     "/images/wallpapers/scenery/wallhaven-21j11g.jpg",
-    "/images/wallpapers/scenery/wallhaven-6l7m76.jpg",
-    "/images/wallpapers/scenery/wallhaven-8gpe31.jpg",
     "/images/wallpapers/scenery/wallhaven-yqw88g.jpg"
   ],
   "sky": [
@@ -47,7 +45,6 @@ export const wallpaperPaths: Record<string, string[]> = {
     "/images/wallpapers/girls/wallhaven-rqw2g7.jpg",
     "/images/wallpapers/girls/wallhaven-rqw7ej.jpg",
     "/images/wallpapers/girls/wallhaven-rrdgp1.jpg",
-    "/images/wallpapers/girls/wallhaven-w5w83x.jpg",
     "/images/wallpapers/girls/wallhaven-yqw73d.jpg",
     "/images/wallpapers/girls/wallhaven-yxoejx.jpg",
     "/images/wallpapers/girls/wallhaven-zyxq6j.jpg"
@@ -63,18 +60,6 @@ export const wallpapers: WallpaperEntry[] = [
     "category": "scenery",
     "source": "https://wallhaven.cc/w/21j11g",
     "size": 473417
-  },
-  {
-    "file": "/images/wallpapers/scenery/wallhaven-6l7m76.jpg",
-    "category": "scenery",
-    "source": "https://wallhaven.cc/w/6l7m76",
-    "size": 190437
-  },
-  {
-    "file": "/images/wallpapers/scenery/wallhaven-8gpe31.jpg",
-    "category": "scenery",
-    "source": "https://wallhaven.cc/w/8gpe31",
-    "size": 395306
   },
   {
     "file": "/images/wallpapers/scenery/wallhaven-yqw88g.jpg",
@@ -219,12 +204,6 @@ export const wallpapers: WallpaperEntry[] = [
     "category": "girls",
     "source": "https://wallhaven.cc/w/rrdgp1",
     "size": 680749
-  },
-  {
-    "file": "/images/wallpapers/girls/wallhaven-w5w83x.jpg",
-    "category": "girls",
-    "source": "https://wallhaven.cc/w/w5w83x",
-    "size": 275089
   },
   {
     "file": "/images/wallpapers/girls/wallhaven-yqw73d.jpg",

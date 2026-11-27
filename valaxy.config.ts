@@ -3,6 +3,14 @@ import { defineValaxyConfig } from 'valaxy'
 import { HitokotoType, addonHitokoto } from 'valaxy-addon-hitokoto'
 import { addonVercount } from 'valaxy-addon-vercount'
 import { addonWaline } from 'valaxy-addon-waline'
+
+// 把全局音乐播放器注入每个页面的 HTML（播放器脚本自身不受 SPA 路由切换影响）
+const injectMusicPlayer = {
+  name: 'rib:inject-music-player',
+  transformIndexHtml(html: string) {
+    return html.replace('</body>', '  <script type="module" src="/music-player.js"></script>\n</body>')
+  },
+}
 // 由 scripts/sync-wallpapers.mjs 自动生成的壁纸清单
 import { allWallpaperPaths } from './data/wallpaper-paths'
 
@@ -36,6 +44,7 @@ export default defineValaxyConfig<ThemeUserConfig>({
 
   vite: {
     base: '/',
+    plugins: [injectMusicPlayer],
   },
 
   themeConfig: {
@@ -68,8 +77,6 @@ export default defineValaxyConfig<ThemeUserConfig>({
       { text: '归档', link: '/archives/', icon: 'i-ri-archive-line' },
       { text: '分类', link: '/categories/', icon: 'i-ri-folder-2-line' },
       { text: '标签', link: '/tags/', icon: 'i-ri-price-tag-3-line' },
-      { text: '友链', link: '/links/', icon: 'i-ri-links-line' },
-      { text: '壁纸', link: '/wallpapers/', icon: 'i-ri-image-line' },
       { text: '关于', link: '/about/', icon: 'i-ri-user-3-line' },
     ],
 

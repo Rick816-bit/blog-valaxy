@@ -4,8 +4,7 @@ date: 2026-11-25
 tags: [awful]
 categories: [随笔]
 ---
-
-
+格式问题
 <!-- more -->
 
 # 可恶的记事本

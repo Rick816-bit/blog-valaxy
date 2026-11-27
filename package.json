@@ -9,9 +9,10 @@
   },
   "scripts": {
     "sync:wallpapers": "node scripts/sync-wallpapers.mjs",
-    "predev": "node scripts/sync-wallpapers.mjs",
-    "prebuild": "node scripts/sync-wallpapers.mjs",
-    "prebuild:ssg": "node scripts/sync-wallpapers.mjs",
+    "sync:music": "node scripts/sync-music.mjs",
+    "predev": "node scripts/sync-wallpapers.mjs && node scripts/sync-music.mjs",
+    "prebuild": "node scripts/sync-wallpapers.mjs && node scripts/sync-music.mjs",
+    "prebuild:ssg": "node scripts/sync-wallpapers.mjs && node scripts/sync-music.mjs",
     "build": "valaxy build --ssg",
     "build:spa": "valaxy build",
     "build:ssg": "valaxy build --ssg",
