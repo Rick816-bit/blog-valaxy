@@ -101,6 +101,13 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
+    '/posts/2026-11-27': RouteRecordInfo<
+      '/posts/2026-11-27',
+      '/posts/2026-11-27',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
     '/posts/hello-rib': RouteRecordInfo<
       '/posts/hello-rib',
       '/posts/hello-rib',
@@ -149,7 +156,7 @@ declare module 'vue-router/auto-routes' {
    * @internal
    */
   export interface _RouteFileInfoMap {
-    'node_modules/.pnpm/valaxy-theme-sakura@1.0.1_@_d820ba9fdf88f6da0956a83368db9fcb/node_modules/valaxy-theme-sakura/pages/index.md': {
+    'pages/index.md': {
       routes:
         | '/'
       views:
@@ -224,6 +231,14 @@ declare module 'vue-router/auto-routes' {
     'pages/posts/2026-11-26.md': {
       routes:
         | '/posts/2026-11-26'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'pages/posts/2026-11-27.md': {
+      routes:
+        | '/posts/2026-11-27'
       views:
         | never
       pathParamNames:

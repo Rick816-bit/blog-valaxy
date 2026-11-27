@@ -8,6 +8,10 @@
     "node": ">=22.12.0"
   },
   "scripts": {
+    "sync:wallpapers": "node scripts/sync-wallpapers.mjs",
+    "predev": "node scripts/sync-wallpapers.mjs",
+    "prebuild": "node scripts/sync-wallpapers.mjs",
+    "prebuild:ssg": "node scripts/sync-wallpapers.mjs",
     "build": "valaxy build --ssg",
     "build:spa": "valaxy build",
     "build:ssg": "valaxy build --ssg",

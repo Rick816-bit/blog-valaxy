@@ -10,14 +10,22 @@ interface WallpaperEntry {
 
 const items = wallpapers as WallpaperEntry[]
 
-const categories = [
-  { key: 'all', label: '全部' },
-  { key: 'scenery', label: '风景' },
-  { key: 'sky', label: '天空' },
-  { key: 'city', label: '城市' },
-  { key: 'daily', label: '日常' },
-  { key: 'girls', label: '人物' },
-]
+// 已知分类的中文名；新增分类目录会自动出现在标签页里，显示为文件夹名
+const CATEGORY_LABELS: Record<string, string> = {
+  scenery: '风景',
+  sky: '天空',
+  city: '城市',
+  daily: '日常',
+  girls: '人物',
+}
+
+const categories = computed(() => {
+  const keys = [...new Set(items.map(item => item.category))]
+  return [
+    { key: 'all', label: '全部' },
+    ...keys.map(key => ({ key, label: CATEGORY_LABELS[key] ?? key })),
+  ]
+})
 
 const active = ref('all')
 

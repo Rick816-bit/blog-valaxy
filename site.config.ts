@@ -49,6 +49,11 @@ export default defineSiteConfig({
     enable: true,
   },
 
+  // 不显示文章底部的版权声明块
+  license: {
+    enabled: false,
+  },
+
   // Tip and sponsor QR codes are off. Uncomment and replace the example to enable them.
   sponsor: {
     enable: false,

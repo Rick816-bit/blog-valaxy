@@ -3,6 +3,8 @@ import { defineValaxyConfig } from 'valaxy'
 import { HitokotoType, addonHitokoto } from 'valaxy-addon-hitokoto'
 import { addonVercount } from 'valaxy-addon-vercount'
 import { addonWaline } from 'valaxy-addon-waline'
+// 由 scripts/sync-wallpapers.mjs 自动生成的壁纸清单
+import { allWallpaperPaths } from './data/wallpaper-paths'
 
 // add icons what you will need
 const safelist = [
@@ -44,38 +46,7 @@ export default defineValaxyConfig<ThemeUserConfig>({
     hero: {
       title: 'RiB',
       motto: 'Have some RiBs!',
-      urls: [
-        // scenery
-        '/images/wallpapers/scenery/wallhaven-21j11g.jpg',
-        '/images/wallpapers/scenery/wallhaven-8gpe31.jpg',
-        // sky
-        '/images/wallpapers/sky/wallhaven-7jm33o.jpg',
-        '/images/wallpapers/sky/wallhaven-gwv88d.jpg',
-        '/images/wallpapers/sky/wallhaven-k8rx7q.jpg',
-        '/images/wallpapers/sky/wallhaven-pomr6m.jpg',
-        // city
-        '/images/wallpapers/city/wallhaven-21j36y.jpg',
-        '/images/wallpapers/city/wallhaven-qr5mdl.jpg',
-        '/images/wallpapers/city/wallhaven-w5w136.jpg',
-        // daily
-        '/images/wallpapers/daily/wallhaven-6l7d6q.jpg',
-        '/images/wallpapers/daily/wallhaven-7jmx19.jpg',
-        '/images/wallpapers/daily/wallhaven-jervly.jpg',
-        // girls
-        '/images/wallpapers/girls/home-wallpaper.jpg',
-        '/images/wallpapers/girls/wallhaven-21jgpg.jpg',
-        '/images/wallpapers/girls/wallhaven-3l2vm3.jpg',
-        '/images/wallpapers/girls/wallhaven-3z9dz9.jpg',
-        '/images/wallpapers/girls/wallhaven-6le9xw.jpg',
-        '/images/wallpapers/girls/wallhaven-858k3j.jpg',
-        '/images/wallpapers/girls/wallhaven-gwvqqq.jpg',
-        '/images/wallpapers/girls/wallhaven-rqw2m1.jpg',
-        '/images/wallpapers/girls/wallhaven-rqw7ej.jpg',
-        '/images/wallpapers/girls/wallhaven-rrdgp1.jpg',
-        '/images/wallpapers/girls/wallhaven-yqw73d.jpg',
-        '/images/wallpapers/girls/wallhaven-yxoejx.jpg',
-        '/images/wallpapers/girls/wallhaven-zyxq6j.jpg',
-      ],
+      urls: allWallpaperPaths,
       randomUrls: true,
       fixedImg: true,
       style: 'dim',
@@ -140,21 +111,7 @@ export default defineValaxyConfig<ThemeUserConfig>({
     postList: {
       text: '最新文章',
       isImageReversed: true,
-      defaultImage: [
-        '/images/wallpapers/scenery/wallhaven-21j11g.jpg', '/images/wallpapers/scenery/wallhaven-8gpe31.jpg',
-        '/images/wallpapers/sky/wallhaven-7jm33o.jpg', '/images/wallpapers/sky/wallhaven-gwv88d.jpg',
-        '/images/wallpapers/sky/wallhaven-k8rx7q.jpg', '/images/wallpapers/sky/wallhaven-pomr6m.jpg',
-        '/images/wallpapers/city/wallhaven-21j36y.jpg', '/images/wallpapers/city/wallhaven-qr5mdl.jpg',
-        '/images/wallpapers/city/wallhaven-w5w136.jpg', '/images/wallpapers/daily/wallhaven-6l7d6q.jpg',
-        '/images/wallpapers/daily/wallhaven-7jmx19.jpg', '/images/wallpapers/daily/wallhaven-jervly.jpg',
-        '/images/wallpapers/girls/home-wallpaper.jpg', '/images/wallpapers/girls/wallhaven-21jgpg.jpg',
-        '/images/wallpapers/girls/wallhaven-3l2vm3.jpg', '/images/wallpapers/girls/wallhaven-3z9dz9.jpg',
-        '/images/wallpapers/girls/wallhaven-6le9xw.jpg', '/images/wallpapers/girls/wallhaven-858k3j.jpg',
-        '/images/wallpapers/girls/wallhaven-gwvqqq.jpg', '/images/wallpapers/girls/wallhaven-rqw2m1.jpg',
-        '/images/wallpapers/girls/wallhaven-rqw7ej.jpg', '/images/wallpapers/girls/wallhaven-rrdgp1.jpg',
-        '/images/wallpapers/girls/wallhaven-yqw73d.jpg', '/images/wallpapers/girls/wallhaven-yxoejx.jpg',
-        '/images/wallpapers/girls/wallhaven-zyxq6j.jpg',
-      ],
+      defaultImage: allWallpaperPaths,
       categoryOrder: ['Valaxy', '开发', '随笔'],
     },
 
