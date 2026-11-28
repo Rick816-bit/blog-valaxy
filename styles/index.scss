@@ -8,3 +8,61 @@
   color: var(--sakura-color-text-deep);
   background-color: var(--sakura-color-muted-background);
 }
+
+// 内置 nprogress 只在归档页用自定义提示，其它页面不显示加载条
+#nprogress {
+  display: none !important;
+}
+
+// 页面切换加载提示（public/page-loading.js 控制显隐），显示在页头图片下方
+#rib-page-loading {
+  position: fixed;
+  left: 50%;
+  z-index: 2500;
+  display: none;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: var(--sakura-card-bg, rgba(20, 20, 22, 0.9));
+  border: 1px solid var(--sakura-color-divider, rgba(255, 255, 255, 0.12));
+  color: var(--sakura-color-text, #f5f5f5);
+  font-size: 13px;
+  line-height: 1.6;
+  letter-spacing: 0.06em;
+  transform: translateX(-50%);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  pointer-events: none;
+  animation: rib-loading-fade 0.24s ease both;
+}
+
+#rib-page-loading .rib-loading-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--sakura-color-primary, #ff4e6a);
+  animation: rib-loading-pulse 1s ease-in-out infinite;
+}
+
+@keyframes rib-loading-fade {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes rib-loading-pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(0.8);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

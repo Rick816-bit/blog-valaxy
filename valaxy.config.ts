@@ -8,7 +8,7 @@ import { addonWaline } from 'valaxy-addon-waline'
 const injectMusicPlayer = {
   name: 'rib:inject-music-player',
   transformIndexHtml(html: string) {
-    return html.replace('</body>', '  <script type="module" src="/music-player.js"></script>\n</body>')
+    return html.replace('</body>', '  <script type="module" src="/music-player.js"></script>\n  <script type="module" src="/page-loading.js"></script>\n</body>')
   },
 }
 // 由 scripts/sync-wallpapers.mjs 自动生成的壁纸清单
