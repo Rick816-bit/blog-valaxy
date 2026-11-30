@@ -66,3 +66,33 @@
     transform: scale(1);
   }
 }
+
+// 文章页头图：按 16:9 比例展示，避免宽屏下把壁纸裁得只剩中间一条
+.sakura-post-header {
+  aspect-ratio: 16 / 9;
+  height: auto;
+  min-height: clamp(220px, 30vw, 420px);
+  max-height: 78vh;
+}
+
+.sakura-post-header .sakura-header-cover {
+  height: 100%;
+}
+
+// 全站樱花飘落（public/sakura-petals.js 绘制）
+#rib-petals {
+  position: fixed;
+  inset: 0;
+  z-index: 620;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0.8;
+}
+
+@media print {
+  #rib-petals {
+    display: none;
+  }
+}
+

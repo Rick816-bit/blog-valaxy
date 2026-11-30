@@ -108,6 +108,20 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
+    '/posts/2026-11-28': RouteRecordInfo<
+      '/posts/2026-11-28',
+      '/posts/2026-11-28',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/posts/2026-11-29': RouteRecordInfo<
+      '/posts/2026-11-29',
+      '/posts/2026-11-29',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
     '/posts/hello-rib': RouteRecordInfo<
       '/posts/hello-rib',
       '/posts/hello-rib',
@@ -239,6 +253,22 @@ declare module 'vue-router/auto-routes' {
     'pages/posts/2026-11-27.md': {
       routes:
         | '/posts/2026-11-27'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'pages/posts/2026-11-28.md': {
+      routes:
+        | '/posts/2026-11-28'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'pages/posts/2026-11-29.md': {
+      routes:
+        | '/posts/2026-11-29'
       views:
         | never
       pathParamNames:
